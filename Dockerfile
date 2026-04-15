@@ -1,4 +1,4 @@
-FROM golang:1.25.6-alpine
+FROM golang:1.26.2-alpine
 
 ENV GOOS="linux"
 ENV CGO_ENABLED=0
